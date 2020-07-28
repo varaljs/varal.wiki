@@ -14,19 +14,19 @@ npm install varal --save
 
 #### **基础**
 
-* [服务与配置](Varal.md)
-* [请求生命周期](Application.md)
-* [路由](Route.md)
-* [中间件](Middleware.md)
-* [控制器](Controller.md)
-* [服务](Service.md)
-* [插件](Plugins.md)
+* [服务与配置](Varal)
+* [请求生命周期](Application)
+* [路由](Route)
+* [中间件](Middleware)
+* [控制器](Controller)
+* [服务](Service)
+* [插件](Plugins)
 
 #### **综合**
 
-* [数据库](Database.md)
-* [集合](Collection.md)
-* [服务容器](IoC.md)
+* [数据库](Database)
+* [集合](Collection)
+* [服务容器](IoC)
 
 #### **目录结构**
 
