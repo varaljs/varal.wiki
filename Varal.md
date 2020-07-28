@@ -1,6 +1,6 @@
 ## Varal 框架类
 
-Varal 类继承于 IoC容器 - Container 类，但一般只用于定义绑定，在实例化 Application 类时将已绑定的内容传递，在 Application 实例中实现这些绑定，详见 [IoC容器与依赖注入](IoC容器与依赖注入.md)
+Varal 类继承于 IoC容器 - Container 类，但一般只用于定义绑定，在实例化 Application 类时将已绑定的内容传递，在 Application 实例中实现这些绑定，详见 [IoC容器与依赖注入](IoC)
 
 Varal 类通过 `require('varal')` 获取，使用构造方法创建实例。
 
